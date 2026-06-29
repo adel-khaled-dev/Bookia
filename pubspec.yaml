@@ -1,0 +1,52 @@
+name: bookia
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  carousel_slider: ^5.1.2
+  device_preview: ^1.3.1
+  dio: ^5.9.2
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_svg: ^2.2.4
+  go_router: ^17.2.0
+  lottie: ^3.3.2
+  pinput: ^6.0.2
+  shared_preferences: ^2.5.5
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^2.0.1
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/
+    - assets/icons/
+    - assets/icon_Bottom_Navigation_Bar/
+    - assets/image/
+
+  fonts:
+    - family: fontApp
+      fonts:
+        - asset: assets/fonts/DMSerifDisplay-Regular.ttf
+        - asset: assets/fonts/DMSerifDisplay-Italic.ttf
+          style: italic
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/image/Bookia.svg
+  color_dark: "#ffffff"
+
+  android_12:
+    color: "#ffffff"
+    image: assets/image/Bookia.png
+    color_dark: "#ffffff"
