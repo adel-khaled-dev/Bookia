@@ -24,17 +24,19 @@ class AddWishList extends StatelessWidget {
         },
         builder: (context, state) {
           var cubit = context.read<ActionCubit>();
-
+          bool wish = cubit.check(id);
           return IconButton(
             onPressed: () {
-              cubit.addActionWishlist(id);
+              if (wish) {
+                cubit.rmoveActionWishlist(id);
+              } else {
+                cubit.addActionWishlist(id);
+              }
             },
 
             icon: Icon(
               Icons.bookmark_border,
-              color: state is WishListActionSuscces
-                  ? AppColor.primary
-                  : AppColor.dark,
+              color: wish ? AppColor.primary : null,
             ),
           );
         },

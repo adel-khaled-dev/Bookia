@@ -10,11 +10,8 @@ class ActionCubit extends Cubit<WishlistActionState> {
   Future<void> addActionWishlist(int id) async {
     emit(WishListActionLoding());
     var data = await WishRepo.addWishList(id);
-    ListShered.setListId(
-      (data?.data?.data ?? []).map((e) => e.id ?? 0).toList(),
-    );
-    check(id);
-    if (data != null && check(id) == true) {
+
+    if (data != null) {
       emit(WishListActionSuscces(data.message ?? ""));
     } else {
       emit(WishListActionError("يوجد خطأ"));
@@ -25,11 +22,8 @@ class ActionCubit extends Cubit<WishlistActionState> {
   Future<void> rmoveActionWishlist(int id) async {
     emit(WishListActionLoding());
     var data = await WishRepo.removeWishList(id);
-    ListShered.setListId(
-      (data?.data?.data ?? []).map((e) => e.id ?? 0).toList(),
-    );
-    check(id);
-    if (data != null && check(id) == true) {
+
+    if (data != null) {
       emit(WishListActionSuscces(data.message ?? ""));
     } else {
       emit(WishListActionError("يوجد خطأ"));

@@ -23,6 +23,7 @@ void showMaseg(BuildContext context, String maseg, StateMesseg states) {
           ? AppColor.primary
           : AppColor.red,
       elevation: 0,
+      duration: Duration(milliseconds: 300),
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
       content: Row(
         children: [
