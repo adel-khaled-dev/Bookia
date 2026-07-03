@@ -63,11 +63,10 @@ class WishRepo {
     }
     return null;
   }
+
   static void wishCashlist(List<Product> id) {
-  List<int> wishIds = [];
-  wishIds = id.map((e) => e.id ?? 0).toList();
-  ListShered.setListId(wishIds);
+    List<int> wishIds = [];
+    wishIds = id.map((e) => e.id ?? 0).toList();
+    ListShered.setListId(wishIds);
+  }
 }
-}
-
-

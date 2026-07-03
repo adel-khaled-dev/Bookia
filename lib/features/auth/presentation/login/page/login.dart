@@ -34,7 +34,7 @@ class _LoginState extends State<Login> {
           log("sucss");
           pushBase(context, RouteName.main);
         } else if (state is AuthErorrState) {
-          showMaseg(context, state.massege , StateMesseg.error);
+          showMaseg(context, state.massege, StateMesseg.error);
           log("erorr");
           pop(context);
         } else if (state is AuthLodingState) {

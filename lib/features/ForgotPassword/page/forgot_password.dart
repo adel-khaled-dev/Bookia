@@ -23,14 +23,14 @@ class ForgotPassword extends StatelessWidget {
     return BlocListener<ForgetpassCubit, ForgetpassState>(
       listener: (context, state) {
         if (state is ForgetSucssState) {
-          showMaseg(context, state.massege,StateMesseg.sucesss);
+          showMaseg(context, state.massege, StateMesseg.sucesss);
           pushReplacement(
             context,
             RouteName.otp,
             extra: cubit.emailController.text,
           );
         } else if (state is ForgetErrorState) {
-          showMaseg(context, state.error,StateMesseg.error);
+          showMaseg(context, state.error, StateMesseg.error);
           return;
         }
       },

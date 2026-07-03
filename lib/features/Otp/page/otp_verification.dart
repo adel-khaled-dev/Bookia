@@ -25,7 +25,7 @@ class OTP extends StatelessWidget {
         if (state is OtpSucssesState) {
           pushBase(context, RouteName.creatpassword);
         } else if (state is OtpErrorState) {
-          showMaseg(context, state.error,StateMesseg.error);
+          showMaseg(context, state.error, StateMesseg.error);
         }
       },
       child: Scaffold(

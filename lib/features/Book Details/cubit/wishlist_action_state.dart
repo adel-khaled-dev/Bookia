@@ -11,5 +11,5 @@ class WishListActionSuscces extends WishlistActionState {
 
 class WishListActionError extends WishlistActionState {
   WishListActionError(this.masseg);
-   String masseg;
+  String masseg;
 }

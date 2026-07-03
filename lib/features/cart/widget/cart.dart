@@ -97,7 +97,6 @@ class _CartState extends State<Cart> {
           Spacer(),
           Icon(Icons.remove_circle),
           5.w,
-          
         ],
       ),
     );
